@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853056049863",
+    "project_id": "tripapp-ea00f",
+    "storage_bucket": "tripapp-ea00f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853056049863:android:6b271dab38c36fdaede4e2",
+        "android_client_info": {
+          "package_name": "com.example.tripapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN64GeOgyMc_a7mU2RCn3fQBoJbkWokjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

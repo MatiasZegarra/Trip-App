@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TripApp</string>
+    <string name="explorer_nthe_world">Explorer\nThe World</string>
+    <string name="manage_your_trips_nwith_our_app">Manage Your Trips\nWith Our App</string>
+    <string name="let_s_start"><![CDATA[Let\'s Start >]]></string>
+    <string name="travel_made_n_effortless">Travel Made\n Effortless</string>
+    <string name="travel">Travel</string>
+    <string name="upcoming_schedules">Upcoming Schedules</string>
+    <string name="flights">Flights</string>
+    <string name="boats">Boats</string>
+    <string name="bus">Bus</string>
+</resources>
